@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <style>
+        body{
+            background: #202020;
+        }
+        .container{
+            margin: 0 auto;
+            max-width: 1200px;
+            width: 100%;
+        }
+        .accordion{
+            width: 100%;
+            background: #020019;
+            border-radius: 10px;
+            color: white;
+            margin-bottom: 10px;
+        }
+        .accordion_title{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+            cursor: pointer;
+        }
+        .accordion_item{
+            box-sizing: border-box;
+            width: 100%;
+            height: 0;
+            background: #020019;
+            border-radius: 10px;
+            visibility: hidden;
+            overflow: hidden;
+            transition: all 0.5s;
+        }
+        .active{
+            visibility: visible;
+            height: 200px;
+            padding: 10px;
+            transition: all 0.5s;
+        }
+        .arrow{
+            transition: all 0.5s;
+            transform: rotate(-90deg);
+        }
+        .arrowActive{
+            transform: rotate(90deg);
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="accordion">
+        <div class="accordion_title">
+            <p>TEST</p>
+            <p class="arrow"> > </p>
+        </div>
+        <div class="accordion_item">
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi, eos, sapiente! Alias consequatur dolor, ducimus est in, laboriosam libero natus pariatur possimus quasi qui quia repudiandae sed sequi tempora veritatis?</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi, eos, sapiente! Alias consequatur dolor, ducimus est in, laboriosam libero natus pariatur possimus quasi qui quia repudiandae sed sequi tempora veritatis?</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi, eos, sapiente! Alias consequatur dolor, ducimus est in, laboriosam libero natus pariatur possimus quasi qui quia repudiandae sed sequi tempora veritatis?</p>
+        </div>
+    </div>
+    <div class="accordion">
+        <div class="accordion_title">
+            <p>TEST</p>
+            <p class="arrow"> > </p>
+        </div>
+        <div class="accordion_item">
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi, eos, sapiente! Alias consequatur dolor, ducimus est in, laboriosam libero natus pariatur possimus quasi qui quia repudiandae sed sequi tempora veritatis?</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi, eos, sapiente! Alias consequatur dolor, ducimus est in, laboriosam libero natus pariatur possimus quasi qui quia repudiandae sed sequi tempora veritatis?</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi, eos, sapiente! Alias consequatur dolor, ducimus est in, laboriosam libero natus pariatur possimus quasi qui quia repudiandae sed sequi tempora veritatis?</p>
+        </div>
+    </div>
+    <div class="accordion">
+        <div class="accordion_title">
+            <p>TEST</p>
+            <p class="arrow"> > </p>
+        </div>
+        <div class="accordion_item">
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi, eos, sapiente! Alias consequatur dolor, ducimus est in, laboriosam libero natus pariatur possimus quasi qui quia repudiandae sed sequi tempora veritatis?</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi, eos, sapiente! Alias consequatur dolor, ducimus est in, laboriosam libero natus pariatur possimus quasi qui quia repudiandae sed sequi tempora veritatis?</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi, eos, sapiente! Alias consequatur dolor, ducimus est in, laboriosam libero natus pariatur possimus quasi qui quia repudiandae sed sequi tempora veritatis?</p>
+        </div>
+    </div>
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
